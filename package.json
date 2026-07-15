@@ -1,0 +1,10 @@
+{
+    "name" : "async-rate-limiter",
+    "version" : "1.0.0",
+    "description" : "A simple async rate limiter for Node.js",
+    "type": "module",
+    "scripts": {
+        "start" : "node index.js"
+    }
+
+}
